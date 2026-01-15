@@ -2,6 +2,7 @@
   "name": "reqstudio-react",
   "version": "1.0.0",
   "private": true,
+  "homepage": "https://tokol.github.io/reqstudio",
   "dependencies": {
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.1",
@@ -20,11 +21,14 @@
     "zustand": "^5.0.10"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject"
-  },
+  "start": "react-scripts start",
+  "build": "react-scripts build",
+  "predeploy": "npm run build",
+  "deploy": "gh-pages -d build",
+  "test": "react-scripts test",
+  "eject": "react-scripts eject"
+},
+
   "browserslist": {
     "production": [
       ">0.2%",
